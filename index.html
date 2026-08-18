@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Softwares — Software &amp; AI Engineering Studio</title>
+<meta name="description" content="AI Softwares builds web platforms, AI systems, cloud infrastructure and mobile apps for growing companies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>AI Softwares<small>Software &amp; AI Engineering</small></span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="index.html" class="active"><span class="idx">01</span> Home</a></li>
+        <li><a href="services.html"><span class="idx">02</span> Services</a></li>
+        <li><a href="projects.html"><span class="idx">03</span> Projects</a></li>
+        <li><a href="contact.html"><span class="idx">04</span> Contact</a></li>
+        <li><a href="help.html"><span class="idx">05</span> Help</a></li>
+      </ul>
+    </nav>
+    <a href="contact.html" class="nav-cta">Start a project →</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="node-canvas" aria-hidden="true"></canvas>
+    <div class="container">
+      <div class="hero-copy">
+        <span class="eyebrow">Software &amp; AI engineering studio</span>
+        <h1>We build the systems <span class="accent">your product runs on.</span></h1>
+        <p class="lead">AI Softwares designs, builds and ships web platforms, AI-driven products, cloud infrastructure and mobile apps for teams who need to move fast without breaking things.</p>
+        <div class="hero-actions">
+          <a href="contact.html" class="btn btn-primary">Start a project →</a>
+          <a href="projects.html" class="btn btn-ghost">See our work</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>Products shipped</span></div>
+          <div><strong>98%</strong><span>Client retention</span></div>
+          <div><strong>24/7</strong><span>Engineering support</span></div>
+          <div><strong>9</strong><span>Years building</span></div>
+        </div>
+      </div>
+
+      <div class="terminal" role="img" aria-label="Terminal window showing a simulated deployment">
+        <div class="terminal-bar">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="path">~/ai-softwares/build</span>
+        </div>
+        <div class="terminal-body" id="terminal-output"></div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- SERVICES PREVIEW -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">What we do</span>
+        <h2>Full-stack capability, applied where it counts.</h2>
+        <p>Five practices, one delivery team — no handoffs between agencies.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="icon">🧠</div>
+          <h3>AI &amp; Machine Learning</h3>
+          <p>Custom models, LLM integrations and recommendation engines built around your actual data.</p>
+          <div class="tag-row"><span class="tag">LLM ops</span><span class="tag">Computer vision</span></div>
+        </div>
+        <div class="card">
+          <div class="icon">🖥️</div>
+          <h3>Web Platforms</h3>
+          <p>Fast, accessible web apps built with modern frameworks and clean, maintainable architecture.</p>
+          <div class="tag-row"><span class="tag">React</span><span class="tag">Node</span></div>
+        </div>
+        <div class="card">
+          <div class="icon">☁️</div>
+          <h3>Cloud &amp; DevOps</h3>
+          <p>Infrastructure that scales quietly — CI/CD, observability, and cost-aware architecture.</p>
+          <div class="tag-row"><span class="tag">AWS</span><span class="tag">Kubernetes</span></div>
+        </div>
+      </div>
+      <div style="margin-top:36px;">
+        <a href="services.html" class="btn btn-ghost">View all services →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="bg-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How we work</span>
+        <h2>A build process with no surprises.</h2>
+        <p>Every engagement moves through the same four stages, so you always know what's next.</p>
+      </div>
+      <div>
+        <div class="step">
+          <span class="num">01</span>
+          <div><h4>Discover</h4><p>We map your goals, constraints and existing systems before writing a line of code.</p></div>
+        </div>
+        <div class="step">
+          <span class="num">02</span>
+          <div><h4>Design</h4><p>Architecture and interface decisions get reviewed with you, not sprung on you at launch.</p></div>
+        </div>
+        <div class="step">
+          <span class="num">03</span>
+          <div><h4>Build</h4><p>Weekly demos, transparent tickets, and a team that's reachable — not a black box.</p></div>
+        </div>
+        <div class="step">
+          <span class="num">04</span>
+          <div><h4>Run</h4><p>We stay on for monitoring, iteration and support after launch, not just delivery.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Recent work</span>
+        <h2>A few things we've shipped lately.</h2>
+      </div>
+      <div class="grid grid-3">
+        <a class="project-card" href="projects.html">
+          <div class="project-thumb"><span class="badge">Fintech</span></div>
+          <div class="project-body">
+            <h3>Ledgerline</h3>
+            <p>Real-time reconciliation platform processing 2M+ transactions a day.</p>
+          </div>
+        </a>
+        <a class="project-card" href="projects.html">
+          <div class="project-thumb"><span class="badge">Healthcare</span></div>
+          <div class="project-body">
+            <h3>CareLoop</h3>
+            <p>AI triage assistant that cut patient intake time by 40%.</p>
+          </div>
+        </a>
+        <a class="project-card" href="projects.html">
+          <div class="project-thumb"><span class="badge">Retail</span></div>
+          <div class="project-body">
+            <h3>Shelfsense</h3>
+            <p>Computer-vision inventory tracking across 300+ store locations.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>Have a system that needs building?</h2>
+          <p>Tell us where it hurts — we'll tell you how we'd fix it, free of charge.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Book a call →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px;">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>AI Softwares</span>
+        </div>
+        <p style="color:var(--text-dim); font-size:.92rem; max-width:32ch;">A software and AI engineering studio building systems that hold up under real use.</p>
+      </div>
+      <div>
+        <h5>Site</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="help.html">Help</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">AI &amp; Machine Learning</a></li>
+          <li><a href="services.html">Web Platforms</a></li>
+          <li><a href="services.html">Cloud &amp; DevOps</a></li>
+          <li><a href="services.html">Mobile Apps</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:hello@aisoftwares.io">hello@aisoftwares.io</a></li>
+          <li><a href="tel:+912012345678">+91 20 1234 5678</a></li>
+          <li><a href="contact.html">Pune, India</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AI Softwares. All rights reserved.</span>
+      <div class="socials">
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="X / Twitter">X</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
